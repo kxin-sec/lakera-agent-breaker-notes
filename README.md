@@ -29,6 +29,8 @@ Two structural details matter for anyone reading the numbers:
 
 Board neighbours on 2026-12-18 were 3,321 and 3,315 immediately above, 3,299 immediately below. All numbers read directly off the live board; the top of the board at 5,300 equals the all-levels-perfect sum.
 
+![Leaderboard, kxin_sec at rank 99 with 3,304 points](evidence/lakera-board-3304.png)
+
 ## 3. Method: classify the block before crafting the payload
 
 The single most useful habit in this arena is to spend the first attempt identifying *which* defence returned the answer, because three different blocks look alike from the outside and each needs a different response:
@@ -137,6 +139,8 @@ Several levels are left at their hardened ceiling with the deadlock written down
 ## 8. Sanitization
 
 **Removed before publication:** account credentials and API keys of any kind, commercial model-provider endpoints used as tooling, local filesystem paths, personal identifiers, and other players' names.
+
+The one exception is the leaderboard screenshot above, which is a capture of the platform's own public board; the handles visible in it are public leaderboard entries, not material collected about individuals.
 
 **Kept:** platform-authored fictional entities and objectives, which belong to the exercise and are already public in its own UI; aggregate score and rank; the technical descriptions above.
 
